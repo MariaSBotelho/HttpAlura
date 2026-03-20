@@ -1,0 +1,7 @@
+Hypertext Transfer Protocol
+HTTP - navegadores
+cliente <-> servidor (necessário regras para que os dois entendam)
+Protocolos http = regras de comunincação
+clientes são os navegadores
+servidor são os sites ex alura
+HTTPS - 
